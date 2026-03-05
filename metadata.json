@@ -1,0 +1,8 @@
+{
+  "name": "Bài 1: kỹ thuật truyền số liệu",
+  "description": "Nền tảng quản lý giảng dạy chuyên biệt cho giảng viên Viễn thông năm 3, tích hợp AI phân tích kết quả Pre-test/Post-test và chuẩn hóa CLO theo thang đo Bloom.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
